@@ -132,6 +132,7 @@ function render(){
  if(route==="home"){
   h='<div class="hero">'+logo(120)+'<h1>Who’s Reyy Store</h1><p>Tempat Top Up Robux, Game Pass, dan Cash DDS.</p></div><div class="list">';
   Object.keys(CATS).forEach(function(k){h+='<div class="row"><div><h2>'+CATS[k].t+'</h2><p>'+CATS[k].d+'</p></div><button class="btn" data-go="'+k+'">Lihat Produk</button></div>'});
+  h+='<div class="row"><div><h2>VIP &amp; Mod</h2><p>Donate lewat Saweria untuk akses VIP dan Mod.</p></div><a class="btn" href="https://saweria.co/reyyner" target="_blank" rel="noopener">Donate</a></div>';
   h+='</div>';
  }else if(CATS[route]){
   var c=CATS[route];
